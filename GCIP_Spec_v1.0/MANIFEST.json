@@ -1,0 +1,82 @@
+{
+  "package": "Global Connection Intelligence Platform Specification",
+  "version": "1.0",
+  "date": "2026-11-27",
+  "files": [
+    {
+      "name": "00_README.md",
+      "bytes": 2887,
+      "sha256": "3f97ec4f119b5d35ccbeb76c30d5d30e0c0ab0723613a2ea32ee8d4101fb0357"
+    },
+    {
+      "name": "01_PRD.md",
+      "bytes": 14659,
+      "sha256": "7440b7ea18b4c409a4fd45c7b98cefbb893a387021db660dc56197121ec7ab76"
+    },
+    {
+      "name": "02_ARCHITECTURE.md",
+      "bytes": 8229,
+      "sha256": "6cdbcda088c9a700d0418d99bf284246642ce0c6062ea579cb7e261b9a650657"
+    },
+    {
+      "name": "03_INTELLIGENCE_METHODOLOGY.md",
+      "bytes": 10649,
+      "sha256": "fa9376b551a86c886bbb018afe35be414c86100eaa7952ec5af1c2141a56110e"
+    },
+    {
+      "name": "04_DATA_MODEL.md",
+      "bytes": 6838,
+      "sha256": "20f79725967c6fffb338a19fee39990754684cdd7de9334b023c72a59a246525"
+    },
+    {
+      "name": "05_AGENT_ORGANIZATION.md",
+      "bytes": 6537,
+      "sha256": "1eec9f4613dd590010753924e9182098bb7c7ba5015996c74aa759f51af6fca6"
+    },
+    {
+      "name": "06_SECURITY_GOVERNANCE.md",
+      "bytes": 6940,
+      "sha256": "f5a9e7aaf35cbc75db7e4319babc9de0484fddb7a6e3c11ac282dedadb5e1c30"
+    },
+    {
+      "name": "07_DATA_SOURCES.md",
+      "bytes": 5490,
+      "sha256": "0748057683399c1e6c24c18f9277b407815c47f155f0c16d74c0fee7d4277f38"
+    },
+    {
+      "name": "08_ROADMAP.md",
+      "bytes": 5868,
+      "sha256": "1f1fed60c082ba6675e99165d9fbdd9444937875e9c26edcfab9efcab4f8061e"
+    },
+    {
+      "name": "09_API_EVENTS.md",
+      "bytes": 3848,
+      "sha256": "cc55169219c0492e073a80ed2e26e5c13e33e9e593e21bfea2df65f7a35ef6c4"
+    },
+    {
+      "name": "10_TESTING_EVALUATION.md",
+      "bytes": 3331,
+      "sha256": "b22a537260f094d447437e98f615016c0caa84e7b420d734df343f4191f2b66a"
+    },
+    {
+      "name": "11_DECISIONS_OPEN_QUESTIONS.md",
+      "bytes": 3552,
+      "sha256": "b4f095e4a03496aeb3ad020518c1b875bdaa9c83031dac2e9c13961acfe95e8a"
+    },
+    {
+      "name": "12_BUILD_AGENT_PROMPTS.md",
+      "bytes": 6580,
+      "sha256": "4d7c6fafb4c14434a78aabe12e1ff821614666bcadb9ad9766741bcdf79a3712"
+    },
+    {
+      "name": "13_initial_postgres_schema.sql",
+      "bytes": 20142,
+      "sha256": "08133f350edf0c7e00266a816ee4f97094b90e5b84b8a81cb92a01a3e32d5ae6"
+    },
+    {
+      "name": "14_RESEARCH_REFERENCES.md",
+      "bytes": 3702,
+      "sha256": "7925bf36cde85af7d390d26f5db9f03c08a7423acb131bb79b594c179949fb08"
+    }
+  ]
+}
